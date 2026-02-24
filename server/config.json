@@ -1,0 +1,12 @@
+{
+    "rds_host": "cookquest.caxkqgkyuqix.us-east-1.rds.amazonaws.com",
+    "rds_port": "5432",
+    "rds_user": "markma18",
+    "rds_password": "enter_your_password",
+    "rds_db": "cookquest",
+    "server_host": "localhost",
+    "server_port": "8080",
+    "jwt_secret": "dev_secret_change_me",
+    "google_client_id": "enter_your_id",
+    "google_client_secret": "enter_your_secret"
+  }
